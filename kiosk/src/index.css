@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-black m-0 p-0 overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .backdrop-blur-3xl {
+    backdrop-filter: blur(64px);
+  }
+}

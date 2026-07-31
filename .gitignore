@@ -1,0 +1,20 @@
+# Dependencies
+/vendor/
+node_modules/
+
+# Environment
+.env
+
+# Installed lock
+sql/.installed
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Compiled CSS map
+assets/css/style.css.map
